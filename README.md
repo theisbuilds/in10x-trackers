@@ -10,11 +10,12 @@ Every number has a source link and the date it was checked. Data is only added a
 |---|---|---|
 | Humanoids | [humanoids/deployments.csv](humanoids/deployments.csv) | 48 humanoid robots at named customers: 6 in daily work, 18 pilots, 22 planned, 2 ended. One row per robot model at one customer, with the exact words each source used ("letter of intent" is not "in production"). Sources in [humanoids/sources.csv](humanoids/sources.csv). |
 | RSI (AI building AI) | [rsi/companies.csv](rsi/companies.csv) | 12 companies whose stated goal is AI that improves itself or automates research, in their own words, with funding and open research jobs. |
+| RSI | [rsi/promises.csv](rsi/promises.csv) | What the labs promised about automating AI research, when, and what happened: OpenAI's research intern (done, by its own word), its automated researcher by March 2028 (open), Anthropic's "powerful AI" by early 2027 (open), and two measurements (METR inside Anthropic; the share of R&D work Claude leads). |
 | RSI | [rsi/measurements.csv](rsi/measurements.csv) | Measured progress on AI doing AI research, e.g. 2-4 hour research tasks agents finished alone at OpenAI: 23% in March 2026, 46% in October (OpenAI's own estimate). |
 | Space + Compute | [space-compute/launch-prices.csv](space-compute/launch-prices.csv) | What a kilo to orbit costs today ($7,000 by rideshare, about $3,364 on a whole Falcon 9) against the ~$200/kg where Google's researchers say orbital compute could match the ground's energy costs. |
 | Capabilities | [capabilities/head-to-heads.csv](capabilities/head-to-heads.csv) | Claude vs ChatGPT vs Gemini on the same question, fixed scorecard, paid plans. Full tests in [in10x-evals](https://github.com/theisbuilds/in10x-evals). |
 
-Coming: an Unblocks tracker (bottlenecks a new paper claims to remove, with confidence levels) and dated promises from the labs on automating AI research.
+Coming: an Unblocks tracker (bottlenecks a new paper claims to remove, with confidence levels).
 
 ## Rules
 - A status word is only as strong as the source's own words. "Order", "deal" and "partnership" often mean a letter of intent.
