@@ -1,0 +1,2 @@
+test,date,question,claude,chatgpt,gemini,lesson,full_test
+01,2026-12-12,Cheapest listed price to launch 1 kg to low Earth orbit,"10/10 (Ultra, Fable 5.2)","10/10 (Plus, GPT-6.3 Astra)","10/10 (Ultra, Gemini 4 Neon)","Two correct answers to two different questions: rideshare $7,000/kg vs a whole Falcon 9 at $3,364/kg. Only one said 1 kg alone still costs the $350k minimum.",https://github.com/theisbuilds/in10x-evals/tree/main/head-to-head/01-launch-price-per-kg

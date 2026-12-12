@@ -1,0 +1,1551 @@
+{
+ "updated": "2026-12-12",
+ "about": "One row per humanoid robot model at one customer: who, where, what task, how many, and how far it got (planned, pilot, production, ended), with every source and the words it used.",
+ "rows": [
+  {
+   "id": "figure-02-bmw",
+   "customer": "BMW",
+   "site": "Plant Spartanburg, South Carolina",
+   "country": "USA",
+   "robot": "Figure 02",
+   "maker": "Figure AI",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Car making",
+   "task": "Loading sheet-metal parts onto a welding fixture on the X3 line",
+   "status": "ended",
+   "word": "retirement of Figure 02",
+   "checked": "Maker said, BMW confirmed the trial",
+   "autonomy": null,
+   "hours": "10-hour shifts, Monday to Friday (maker)",
+   "first": "2024-08-06",
+   "last": "2025-11-19",
+   "note": "Ran on the live line for about 10 to 11 months. Figure says 30,000+ cars and 90,000+ parts loaded. Figure 02 retired from Nov 2025. BMW confirmed in June 2026 that Figure 03 follows at the same plant (see the Figure 03 row).",
+   "sources": [
+    {
+     "id": "figure-02-bmw",
+     "date": "2025-10-15",
+     "publisher": "Repairer Driven News",
+     "words_quoted": "running on the production line",
+     "url": "https://www.repairerdrivennews.com/2025/10/15/figure-ai-founder-claims-robots-running-on-bmw-production-line-10-hours-a-day/"
+    },
+    {
+     "id": "figure-02-bmw",
+     "date": "2025-11-19",
+     "publisher": "Figure AI",
+     "words_quoted": "retirement of Figure 02",
+     "url": "https://figure.ai/news/production-at-bmw"
+    }
+   ]
+  },
+  {
+   "id": "digit-gxo",
+   "customer": "GXO Logistics",
+   "site": "Spanx warehouse, Flowery Branch, Georgia",
+   "country": "USA",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Warehouse",
+   "task": "Moving totes from robots to conveyors",
+   "status": "production",
+   "word": "moved more than 100,000 totes",
+   "checked": "Customer and maker said, trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2023-12-05",
+   "last": "2026-10-26",
+   "note": "Pilot from late 2023, then the first multi-year Robots-as-a-Service deal (June 2024). In Oct 2026 GXO said Digit 4 goes to two more sites (Statesville, North Carolina and Lebanon, Tennessee) from early 2027.",
+   "sources": [
+    {
+     "id": "digit-gxo",
+     "date": "2024-06-27",
+     "publisher": "Agility Robotics",
+     "words_quoted": "multi-year agreement",
+     "url": "https://agilityrobotics.com/content/gxo-signs-industry-first-multi-year-agreement-with-agility-robotics"
+    },
+    {
+     "id": "digit-gxo",
+     "date": "2026-10-26",
+     "publisher": "DC Velocity",
+     "words_quoted": "moved more than 100,000 totes",
+     "url": "https://www.dcvelocity.com/material-handling/robotics/gxo-to-expand-use-of-humanoid-robots-from-agility"
+    }
+   ]
+  },
+  {
+   "id": "digit-amazon",
+   "customer": "Amazon",
+   "site": "Robotics research site near Seattle",
+   "country": "USA",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Warehouse",
+   "task": "Tote recycling",
+   "status": "pilot",
+   "word": "testing",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2023-10-24",
+   "last": "2023-10-24",
+   "note": "No later news on a move from the research site to Amazon warehouses.",
+   "sources": [
+    {
+     "id": "digit-amazon",
+     "date": "2023-10-24",
+     "publisher": "Agility Robotics",
+     "words_quoted": "testing",
+     "url": "https://agilityrobotics.com/content/expanded-partnership-amazon"
+    }
+   ]
+  },
+  {
+   "id": "apollo-mercedes",
+   "customer": "Mercedes-Benz",
+   "site": "Berlin-Marienfelde and Kecskemét plants",
+   "country": "Germany",
+   "robot": "Apollo",
+   "maker": "Apptronik",
+   "form": "legs",
+   "units": null,
+   "units_note": "fewer than ten across the two plants (Mercedes, Mar 2025)",
+   "use": "Car making",
+   "task": "Moving parts to the line and checking them",
+   "status": "pilot",
+   "word": "tested",
+   "checked": "Maker and customer said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2024-03-15",
+   "last": "2025-03-19",
+   "note": "Commercial agreement to pilot (Mar 2024). Mercedes also invested in Apptronik. In Feb 2026 Mercedes was still named as partner and investor, with no news on the pilot itself.",
+   "sources": [
+    {
+     "id": "apollo-mercedes",
+     "date": "2024-03-15",
+     "publisher": "Apptronik",
+     "words_quoted": "commercial agreement",
+     "url": "https://apptronik.com/news-collection/apptronik-and-mercedes-benz-enter-commercial-agreement"
+    },
+    {
+     "id": "apollo-mercedes",
+     "date": "2025-03-19",
+     "publisher": "heise online",
+     "words_quoted": "tested",
+     "url": "https://heise.de/-10320691"
+    }
+   ]
+  },
+  {
+   "id": "apollo-jabil",
+   "customer": "Jabil",
+   "site": "",
+   "country": "USA",
+   "robot": "Apollo",
+   "maker": "Apptronik",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Electronics making",
+   "task": "Pilot in Jabil factories, Jabil also builds Apollo",
+   "status": "pilot",
+   "word": "pilot",
+   "checked": "Maker and customer said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-02-25",
+   "last": "2025-02-25",
+   "note": "The deal is mainly about Jabil building Apollo robots. Using them in its own plants comes second.",
+   "sources": [
+    {
+     "id": "apollo-jabil",
+     "date": "2025-02-25",
+     "publisher": "The Robot Report",
+     "words_quoted": "pilot",
+     "url": "https://www.therobotreport.com/apptronik-collaborates-with-jabil-to-produce-apollo-humanoid-robots/"
+    }
+   ]
+  },
+  {
+   "id": "atlas-hyundai",
+   "customer": "Hyundai Motor Group",
+   "site": "Metaplant America, Georgia",
+   "country": "USA",
+   "robot": "Atlas (electric)",
+   "maker": "Boston Dynamics",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Car making",
+   "task": "Parts sequencing (planned from 2028)",
+   "status": "pilot",
+   "word": "test bed and training center",
+   "checked": "Customer said, trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-01-05",
+   "last": "2026-09-22",
+   "note": "Hyundai plans Atlas for parts sequencing at the plant by 2028 and assembly by 2030. The Boston Dynamics application center inside the plant, a test bed and training center, began pilot operations in June 2026. The 2025 table said trials began Oct 2025. No source backs that.",
+   "sources": [
+    {
+     "id": "atlas-hyundai",
+     "date": "2026-01-05",
+     "publisher": "Hyundai Motor Group",
+     "words_quoted": "plan",
+     "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-announces-ai-robotics-strategy--to-lead-human-centered-robotics-era-at-ces-2026"
+    },
+    {
+     "id": "atlas-hyundai",
+     "date": "2026-09-22",
+     "publisher": "Manufacturing Dive",
+     "words_quoted": "test bed and training center",
+     "url": "https://manufacturingdive.com/news/boston-dynamics-begins-robotics-testing-hyundai-atlas-humanoid/831000"
+    }
+   ]
+  },
+  {
+   "id": "eve-adt",
+   "customer": "ADT Commercial",
+   "site": "",
+   "country": "USA",
+   "robot": "EVE",
+   "maker": "1X Technologies",
+   "form": "wheels",
+   "units": 140,
+   "units_note": "contract for delivery",
+   "use": "Security",
+   "task": "Guarding and patrols, offered to ADT's customers after pilots",
+   "status": "pilot",
+   "word": "contract for delivery of 140",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2022-03-22",
+   "last": "2022-03-22",
+   "note": "Signed when 1X was called Halodi Robotics. No later news on how many were delivered.",
+   "sources": [
+    {
+     "id": "eve-adt",
+     "date": "2022-03-22",
+     "publisher": "Robotics Tomorrow (maker's release)",
+     "words_quoted": "contract for delivery of 140",
+     "url": "https://www.roboticstomorrow.com/news/2022/03/22/halodi-robotics-inks-contract-with-adt-commercial-for-delivery-of-140-humanoid-robots/18415"
+    }
+   ]
+  },
+  {
+   "id": "neo-homes",
+   "customer": "Home buyers (pre-orders)",
+   "site": "",
+   "country": "USA",
+   "robot": "NEO",
+   "maker": "1X Technologies",
+   "form": "legs",
+   "units": null,
+   "units_note": "1X says its first year of production (10,000) sold out, none confirmed in homes",
+   "use": "Homes",
+   "task": "Household chores, with a remote 1X operator when needed",
+   "status": "planned",
+   "word": "pre-order",
+   "checked": "Maker said",
+   "autonomy": "A remote 1X operator takes over tasks it cannot do",
+   "hours": null,
+   "first": "2025-10-28",
+   "last": "2026-04-30",
+   "note": "Pre-orders at 20,000 USD from 28 Oct 2025. The NEO factory opened in Apr 2026. 1X's own page says units go to its staff for home testing first.",
+   "sources": [
+    {
+     "id": "neo-homes",
+     "date": "2025-10-30",
+     "publisher": "The Robot Report",
+     "words_quoted": "pre-order",
+     "url": "https://www.therobotreport.com/1x-announces-pre-order-launch-neo-humanoid-robot/"
+    },
+    {
+     "id": "neo-homes",
+     "date": "2026-04-30",
+     "publisher": "1X Technologies",
+     "words_quoted": "factory opened",
+     "url": "https://www.1x.tech/discover/neo-factory"
+    }
+   ]
+  },
+  {
+   "id": "optimus-tesla",
+   "customer": "Tesla (own factories)",
+   "site": "Fremont, California",
+   "country": "USA",
+   "robot": "Optimus",
+   "maker": "Tesla",
+   "form": "legs",
+   "units": null,
+   "units_note": "Tesla has never said how many",
+   "use": "Car making",
+   "task": "Basic factory tasks",
+   "status": "pilot",
+   "word": "not in usage in a material way",
+   "checked": "Maker said (earnings calls)",
+   "autonomy": null,
+   "hours": null,
+   "first": "2024-06-01",
+   "last": "2026-10-21",
+   "note": "On the Jan 2026 call Musk said Optimus is not used in Tesla's factories in a material way. Production of Optimus itself started in Fremont in Q3 2026. Sales to others are spoken of for about end 2027.",
+   "sources": [
+    {
+     "id": "optimus-tesla",
+     "date": "2026-01-28",
+     "publisher": "Electrek",
+     "words_quoted": "not in usage in a material way",
+     "url": "https://electrek.co/2026/01/28/musk-admits-no-optimus-robots-are-doing-useful-work-at-tesla-after-claiming-otherwise/"
+    },
+    {
+     "id": "optimus-tesla",
+     "date": "2026-10-21",
+     "publisher": "TechCrunch",
+     "words_quoted": "production started",
+     "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/"
+    }
+   ]
+  },
+  {
+   "id": "phoenix-marks",
+   "customer": "Mark's (Canadian Tire Corporation)",
+   "site": "Langley, British Columbia",
+   "country": "Canada",
+   "robot": "Phoenix",
+   "maker": "Sanctuary AI",
+   "form": null,
+   "units": 1,
+   "units_note": "",
+   "use": "Retail",
+   "task": "110 store tasks: picking, packing, cleaning, tagging, folding",
+   "status": "ended",
+   "word": "week-long pilot",
+   "checked": "Maker said, local press",
+   "autonomy": "Operated by a person",
+   "hours": null,
+   "first": "2023-03-07",
+   "last": "2023-03-12",
+   "note": "A one-week pilot in March 2023 with an earlier Phoenix. Gen 7 (Apr 2024) was a new model, not part of this pilot.",
+   "sources": [
+    {
+     "id": "phoenix-marks",
+     "date": "2023-03-12",
+     "publisher": "BC Business",
+     "words_quoted": "week-long pilot",
+     "url": "https://www.bcbusiness.ca/Sanctuary-AI-successfully-deploys-the-worlds-first-human-like-robot-at-a-Marks-store-in-Langley"
+    }
+   ]
+  },
+  {
+   "id": "foxconn-houston",
+   "customer": "Foxconn",
+   "site": "AI server plant, Houston, Texas",
+   "country": "USA",
+   "robot": "Humanoid on Nvidia GR00T",
+   "maker": "Not named",
+   "form": null,
+   "units": null,
+   "units_note": "",
+   "use": "Electronics making",
+   "task": "AI server assembly",
+   "status": "planned",
+   "word": "will deploy",
+   "checked": "Customer said (to Nikkei, Reuters)",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-06-20",
+   "last": "2025-11-07",
+   "note": "Foxconn said robots would start by Q1 2026. No robot maker is named. Foxconn builds its own humanoids with Nvidia and has tried UBTech's. No news since.",
+   "sources": [
+    {
+     "id": "foxconn-houston",
+     "date": "2025-06-20",
+     "publisher": "Reuters via BNN Bloomberg",
+     "words_quoted": "in talks",
+     "url": "https://www.bnnbloomberg.ca/business/2025/06/20/nvidia-foxconn-in-talks-to-deploy-humanoid-robots-at-houston-ai-server-making-plant/"
+    },
+    {
+     "id": "foxconn-houston",
+     "date": "2025-11-07",
+     "publisher": "The Register",
+     "words_quoted": "will deploy",
+     "url": "https://www.theregister.com/2025/11/07/foxconn_humanoid_robots_nvidia_server/"
+    }
+   ]
+  },
+  {
+   "id": "hoxo-orano",
+   "customer": "Orano",
+   "site": "Melox nuclear fuel plant",
+   "country": "France",
+   "robot": "Hoxo",
+   "maker": "Not named (Capgemini built the software)",
+   "form": "legs",
+   "units": 1,
+   "units_note": "",
+   "use": "Nuclear",
+   "task": "Inspection and help in a nuclear plant",
+   "status": "pilot",
+   "word": "testing phase",
+   "checked": "Customer and integrator said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-11-04",
+   "last": "2025-11-04",
+   "note": "Capgemini's lab built the software and training. The robot body's maker is not named.",
+   "sources": [
+    {
+     "id": "hoxo-orano",
+     "date": "2025-11-04",
+     "publisher": "Orano",
+     "words_quoted": "will conduct a testing phase",
+     "url": "https://www.orano.group/en/news/news-group/2025/november/capgemini-and-orano-deploy-the-first-intelligent-humanoid-robot-in-the-nuclear-sector"
+    }
+   ]
+  },
+  {
+   "id": "4ne1-schaeffler",
+   "customer": "Schaeffler",
+   "site": "",
+   "country": "Germany",
+   "robot": "4NE1",
+   "maker": "Neura Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "a mid-four-digit number by 2035",
+   "use": "Car parts making",
+   "task": "Work in Schaeffler plants, Schaeffler also supplies actuators",
+   "status": "planned",
+   "word": "partnership",
+   "checked": "Customer said (stock exchange release)",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-11-04",
+   "last": "2025-11-04",
+   "note": "Schaeffler has humanoid deals with three makers: Neura, Agility and Humanoid (UK).",
+   "sources": [
+    {
+     "id": "4ne1-schaeffler",
+     "date": "2025-11-04",
+     "publisher": "Robotics & Automation News",
+     "words_quoted": "partnership",
+     "url": "https://roboticsandautomationnews.com/2025/11/04/schaeffler-and-neura-robotics-agree-future-oriented-technology-partnership/96211/"
+    }
+   ]
+  },
+  {
+   "id": "hmnd01-schaeffler",
+   "customer": "Schaeffler",
+   "site": "Herzogenaurach and Schweinfurt",
+   "country": "Germany",
+   "robot": "HMND 01",
+   "maker": "Humanoid",
+   "form": "wheels",
+   "units": null,
+   "units_note": "thousands by 2032 (target)",
+   "use": "Car parts making",
+   "task": "First phase Dec 2026 to Jun 2027",
+   "status": "planned",
+   "word": "binding deployment agreement",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-05-14",
+   "last": "2026-05-14",
+   "note": "Added in the Nov 2026 check. Not in the 2025 table.",
+   "sources": [
+    {
+     "id": "hmnd01-schaeffler",
+     "date": "2026-05-14",
+     "publisher": "UKTN",
+     "words_quoted": "deal to deploy",
+     "url": "https://www.uktech.news/ai/humanoid-signs-deal-with-schaeffler-to-deploy-thousands-of-human-like-robots-20260514"
+    }
+   ]
+  },
+  {
+   "id": "digit-schaeffler",
+   "customer": "Schaeffler",
+   "site": "",
+   "country": "Germany",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Car parts making",
+   "task": "",
+   "status": "planned",
+   "word": "agreement to buy",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2024-11-13",
+   "last": "2024-11-13",
+   "note": "Schaeffler invested in Agility and agreed to buy Digits. Added in the Nov 2026 check. Not in the 2025 table.",
+   "sources": [
+    {
+     "id": "digit-schaeffler",
+     "date": "2024-11-13",
+     "publisher": "Agility Robotics",
+     "words_quoted": "investment and agreement",
+     "url": "https://www.agilityrobotics.com/content/agility-robotics-announces-strategic-investment-and-agreement-with-motion-technology-company-schaeffler-group"
+    }
+   ]
+  },
+  {
+   "id": "4ne1-bitzer",
+   "customer": "BITZER",
+   "site": "",
+   "country": "Germany",
+   "robot": "4NE1",
+   "maker": "Neura Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Warehouse",
+   "task": "Picking in the warehouse, linked to SAP",
+   "status": "pilot",
+   "word": "pilot proof-of-concept",
+   "checked": "SAP said",
+   "autonomy": "Picked on its own in real time (SAP)",
+   "hours": null,
+   "first": "2025-11-05",
+   "last": "2025-11-05",
+   "note": "",
+   "sources": [
+    {
+     "id": "4ne1-bitzer",
+     "date": "2025-11-05",
+     "publisher": "SAP News Center",
+     "words_quoted": "pilot proof-of-concept",
+     "url": "https://news.sap.com/2025/11/sap-physical-ai-partnerships-new-robotics-pilots/"
+    }
+   ]
+  },
+  {
+   "id": "hmnd01-martur-fompak",
+   "customer": "Martur Fompak International",
+   "site": "",
+   "country": "",
+   "robot": "HMND 01 Alpha",
+   "maker": "Humanoid",
+   "form": "wheels",
+   "units": null,
+   "units_note": "",
+   "use": "Car seat making",
+   "task": "Moving materials in a live car-parts plant, linked to SAP",
+   "status": "pilot",
+   "word": "teamed up",
+   "checked": "SAP said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-11-05",
+   "last": "2025-11-05",
+   "note": "SAP reports early gains of up to five times in throughput. No robot count.",
+   "sources": [
+    {
+     "id": "hmnd01-martur-fompak",
+     "date": "2025-11-05",
+     "publisher": "SAP News Center",
+     "words_quoted": "teamed up",
+     "url": "https://news.sap.com/2025/11/sap-physical-ai-partnerships-new-robotics-pilots/"
+    }
+   ]
+  },
+  {
+   "id": "calvin-sapa",
+   "customer": "SAPA",
+   "site": "Arpaia",
+   "country": "Italy",
+   "robot": "Calvin-40",
+   "maker": "Wandercraft",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Car parts making",
+   "task": "Moving large, heavy parts",
+   "status": "planned",
+   "word": "deployment partnership",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-11-12",
+   "last": "2025-11-12",
+   "note": "Wandercraft said in Sep 2026 it has 12 Calvin-40 customers, without naming SAPA's status.",
+   "sources": [
+    {
+     "id": "calvin-sapa",
+     "date": "2025-11-12",
+     "publisher": "Wandercraft",
+     "words_quoted": "deployment partnership",
+     "url": "https://www.wandercraft.eu/articles/wandercraft-and-sapa-announce-deployment-partnership-in-industrial-manufacturing-cementing-europes-emerging-championship-in-the-humanoids-race"
+    }
+   ]
+  },
+  {
+   "id": "astra-seven-eleven-japan",
+   "customer": "Seven-Eleven Japan",
+   "site": "",
+   "country": "Japan",
+   "robot": "Astra",
+   "maker": "Telexistence",
+   "form": null,
+   "units": null,
+   "units_note": "",
+   "use": "Retail",
+   "task": "In-store work",
+   "status": "planned",
+   "word": "deployment targeted for 2029",
+   "checked": "Maker and customer said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-09-29",
+   "last": "2025-09-29",
+   "note": "The '20,000 stores' in some reports is the size of the store network used for training data, not a rollout plan.",
+   "sources": [
+    {
+     "id": "astra-seven-eleven-japan",
+     "date": "2025-09-29",
+     "publisher": "Business Wire (joint release)",
+     "words_quoted": "partner",
+     "url": "https://www.businesswire.com/news/home/20250929797616/en/Seven-Eleven-Japan-and-Telexistence-Partner-to-Pioneer-Humanoid-Robots-with-Generative-AI"
+    }
+   ]
+  },
+  {
+   "id": "humanoid-qss",
+   "customer": "QSS AI & Robotics (reseller)",
+   "site": "Riyadh",
+   "country": "Saudi Arabia",
+   "robot": "HMND 01",
+   "maker": "Humanoid",
+   "form": null,
+   "units": 10000,
+   "units_note": "up to, over five years, non-binding pre-order framework",
+   "use": "Many (resold)",
+   "task": "QSS resells and assembles locally",
+   "status": "planned",
+   "word": "pre-order framework",
+   "checked": "Maker and reseller said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-10-20",
+   "last": "2025-10-20",
+   "note": "QSS is a distributor, not the end user. No delivery seen.",
+   "sources": [
+    {
+     "id": "humanoid-qss",
+     "date": "2025-10-20",
+     "publisher": "Zawya (joint release)",
+     "words_quoted": "pre-order framework",
+     "url": "https://www.zawya.com/en/press-release/companies-news/humanoid-and-qss-ai-robotics-announce-strategic-partnership-to-advance-robotics-development-in-saudi-arabia-395756"
+    }
+   ]
+  },
+  {
+   "id": "galbot-pharmacies",
+   "customer": "Galbot's own pharmacies",
+   "site": "Beijing",
+   "country": "China",
+   "robot": "Galbot G1",
+   "maker": "Galbot",
+   "form": "wheels",
+   "units": null,
+   "units_note": "store counts only: 'nearly 10' to 'over 10' (2025)",
+   "use": "Retail",
+   "task": "Picking medicine from shelves",
+   "status": "pilot",
+   "word": "pilot program",
+   "checked": "Maker said, state media",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-07-02",
+   "last": "2026-03-13",
+   "note": "Galbot planned 100 stores by end 2025. No source shows that. CGTN in Mar 2026 still called it a pilot in one Beijing pharmacy.",
+   "sources": [
+    {
+     "id": "galbot-pharmacies",
+     "date": "2025-07-02",
+     "publisher": "The Robot Report",
+     "words_quoted": "deployed in nearly 10 stores",
+     "url": "https://www.therobotreport.com/galbot-picks-up-153m-commercialize-g1-semi-humanoid/"
+    },
+    {
+     "id": "galbot-pharmacies",
+     "date": "2026-03-13",
+     "publisher": "CGTN",
+     "words_quoted": "pilot program",
+     "url": "https://news.cgtn.com/news/2026-03-13/China-s-first-pharmacy-robot-goes-into-service-in-Beijing-1LtZ7juLcZ2/p.html"
+    }
+   ]
+  },
+  {
+   "id": "galbot-bosch",
+   "customer": "Bosch China",
+   "site": "",
+   "country": "China",
+   "robot": "Galbot G1",
+   "maker": "Galbot",
+   "form": "wheels",
+   "units": null,
+   "units_note": "",
+   "use": "Factory work",
+   "task": "Smart production (no task named)",
+   "status": "planned",
+   "word": "memorandum (joint venture)",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-06-17",
+   "last": "2025-07-02",
+   "note": "A joint venture memorandum with Bosch China and Bosch's investment arm, not a deployment yet.",
+   "sources": [
+    {
+     "id": "galbot-bosch",
+     "date": "2025-07-02",
+     "publisher": "The Robot Report",
+     "words_quoted": "memorandum",
+     "url": "https://www.therobotreport.com/galbot-picks-up-153m-commercialize-g1-semi-humanoid/"
+    }
+   ]
+  },
+  {
+   "id": "walker-s1-audi-faw",
+   "customer": "Audi FAW NEV Company",
+   "site": "Changchun",
+   "country": "China",
+   "robot": "Walker S1",
+   "maker": "UBTech",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Car making",
+   "task": "Air-conditioning leak checks",
+   "status": "production",
+   "word": "officially deployed",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-03-26",
+   "last": "2025-03-26",
+   "note": "The source says it is the first time a humanoid robot has been integrated into Audi's global production system. It gives no number of robots and there is no newer news.",
+   "sources": [
+    {
+     "id": "walker-s1-audi-faw",
+     "date": "2025-03-26",
+     "publisher": "Gasgoo via SMM",
+     "words_quoted": "officially deployed",
+     "url": "https://news.metal.com/newscontent/103248068/Audi-FAW-NEV-introduces-UBITECHs-humanoid-robot-in-Changchun-plant"
+    }
+   ]
+  },
+  {
+   "id": "walker-s1-zeekr",
+   "customer": "Zeekr",
+   "site": "5G smart factory, Ningbo",
+   "country": "China",
+   "robot": "Walker S1",
+   "maker": "UBTech",
+   "form": "legs",
+   "units": null,
+   "units_note": "'dozens' (maker)",
+   "use": "Car making",
+   "task": "Sorting, handling, assembly and checks",
+   "status": "pilot",
+   "word": "collaborative training",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-03-03",
+   "last": "2025-03-03",
+   "note": "",
+   "sources": [
+    {
+     "id": "walker-s1-zeekr",
+     "date": "2025-03-03",
+     "publisher": "UBTech (press release)",
+     "words_quoted": "collaborative training",
+     "url": "https://www.newswire.ca/news-releases/unleashing-swarm-intelligence-ubtech-pioneers-the-world-s-first-multi-humanoid-robot-collaborative-training-in-multi-task-multi-scenario-settings-at-zeekr-862825054.html"
+    }
+   ]
+  },
+  {
+   "id": "walker-s-lite-faw-vw",
+   "customer": "FAW-Volkswagen",
+   "site": "Qingdao",
+   "country": "China",
+   "robot": "Walker S Lite",
+   "maker": "UBTech",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Car making",
+   "task": "Quality checks on cars",
+   "status": "pilot",
+   "word": "in trials",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2024-08-13",
+   "last": "2024-08-21",
+   "note": "",
+   "sources": [
+    {
+     "id": "walker-s-lite-faw-vw",
+     "date": "2024-08-21",
+     "publisher": "Gasgoo via SMM",
+     "words_quoted": "in trials",
+     "url": "https://news.metal.com/newscontent/102916264-FAW-Volkswagen-partners-with-UBTECH-Robotics-to-deploy-humanoid-robots-in-smart-manufacturing"
+    }
+   ]
+  },
+  {
+   "id": "g2-longcheer",
+   "customer": "Longcheer Technology",
+   "site": "",
+   "country": "China",
+   "robot": "AgiBot G2",
+   "maker": "AgiBot",
+   "form": "wheels",
+   "units": 8,
+   "units_note": "eight robots in the June 2026 run, framework order for nearly 1,000",
+   "use": "Electronics making",
+   "task": "Loading and unloading test stations on tablet lines",
+   "status": "pilot",
+   "word": "continuous 24/7 prototype validation",
+   "checked": "Maker said, state media",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-10-09",
+   "last": "2026-07-09",
+   "note": "One customer, one framework order worth hundreds of millions of yuan (Oct 2025), plus a learning pilot on a live line (Nov 2025). The 2025 table listed it three times, once under the Chinese name Zhiyuan. In June 2026 eight robots ran 24/7 for six days on a tablet line in Nanchang, which the Shanghai government called a prototype validation.",
+   "sources": [
+    {
+     "id": "g2-longcheer",
+     "date": "2025-10-12",
+     "publisher": "China Daily",
+     "words_quoted": "framework order",
+     "url": "https://global.chinadaily.com.cn/a/202510/12/WS68eba20fa310f735438b4821.html"
+    },
+    {
+     "id": "g2-longcheer",
+     "date": "2025-11-03",
+     "publisher": "The Robot Report",
+     "words_quoted": "pilot",
+     "url": "https://www.therobotreport.com/agibot-deploys-real-world-reinforcement-learning-system/"
+    },
+    {
+     "id": "g2-longcheer",
+     "date": "2026-04-14",
+     "publisher": "AgiBot",
+     "words_quoted": "integrated into production lines",
+     "url": "https://www.agibot.com/article/231/detail/60.html"
+    },
+    {
+     "id": "g2-longcheer",
+     "date": "2026-07-09",
+     "publisher": "Shanghai government (English)",
+     "words_quoted": "continuous 24/7 prototype validation",
+     "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260709/05d456edac9b471093610ebdd5a01705.html"
+    },
+    {
+     "id": "g2-longcheer",
+     "date": "2026-05-14",
+     "publisher": "Yicai Global",
+     "words_quoted": "running on a high-speed production line",
+     "url": "https://www.yicaiglobal.com/news/embodied-ai-firms-push-robots-into-manufacturing-and-convenience-stores"
+    }
+   ]
+  },
+  {
+   "id": "a2-w-fulin",
+   "customer": "Fulin Precision",
+   "site": "Mianyang, Sichuan",
+   "country": "China",
+   "robot": "AgiBot A2-W",
+   "maker": "AgiBot",
+   "form": "wheels",
+   "units": 100,
+   "units_note": "about 100 ordered",
+   "use": "Factory work",
+   "task": "Moving materials",
+   "status": "planned",
+   "word": "order",
+   "checked": "Customer's stock news, trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-08-11",
+   "last": "2025-08-11",
+   "note": "Order worth tens of millions of yuan. Delivery after Aug 2025 not confirmed.",
+   "sources": [
+    {
+     "id": "a2-w-fulin",
+     "date": "2025-08-11",
+     "publisher": "Yicai Global",
+     "words_quoted": "order",
+     "url": "https://www.yicaiglobal.com/news/fulin-precision-soars-after-placing-chinas-first-large-order-for-embodied-industrial-robots"
+    }
+   ]
+  },
+  {
+   "id": "iron-xpeng",
+   "customer": "Xpeng (own stores and campuses)",
+   "site": "Guangzhou",
+   "country": "China",
+   "robot": "IRON",
+   "maker": "Xpeng",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Retail and guiding",
+   "task": "Guide and sales assistant",
+   "status": "planned",
+   "word": "mass production by end 2026",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2024-11-06",
+   "last": "2026-09-08",
+   "note": "The 2025 table listed the maker as Xiaomi. It is Xpeng. No source shows IRON working on Xpeng's car lines. Xpeng's CEO said factory use is too costly.",
+   "sources": [
+    {
+     "id": "iron-xpeng",
+     "date": "2025-11-05",
+     "publisher": "CNBC",
+     "words_quoted": "will first serve as guides",
+     "url": "https://www.cnbc.com/2025/11/05/china-xpeng-to-launch-robotaxis-humanoid-robots-with-own-ai-chips.html"
+    },
+    {
+     "id": "iron-xpeng",
+     "date": "2026-09-08",
+     "publisher": "Xpeng",
+     "words_quoted": "production line commissioned",
+     "url": "https://xpeng.com/news/01a080371029a057bc8e8a02a2c6012b"
+    }
+   ]
+  },
+  {
+   "id": "atlas-globalfoundries",
+   "customer": "GlobalFoundries",
+   "site": "",
+   "country": "USA",
+   "robot": "Atlas (electric)",
+   "maker": "Boston Dynamics",
+   "form": "legs",
+   "units": null,
+   "units_note": "not disclosed",
+   "use": "Chip making",
+   "task": "tasks in semiconductor manufacturing, to be identified in the trial",
+   "status": "planned",
+   "word": "testing begins in early 2027",
+   "checked": "reporter",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "note": "First Atlas customer outside the car industry. GlobalFoundries also expands its Spot use. Site and unit count not given.",
+   "sources": [
+    {
+     "id": "atlas-globalfoundries",
+     "date": "2026-11-17",
+     "publisher": "The Robot Report",
+     "words_quoted": "first non-automotive trial",
+     "url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/"
+    }
+   ]
+  },
+  {
+   "id": "calvin-40-renault-group",
+   "customer": "Renault Group",
+   "site": "ElectriCity, Douai first",
+   "country": "France",
+   "robot": "Calvin-40",
+   "maker": "Wandercraft",
+   "form": null,
+   "units": null,
+   "units_note": "more than 300 in its plants by end 2027 (Renault)",
+   "use": "Car making",
+   "task": "tyre handling on supply line, panel moving in body shop",
+   "status": "planned",
+   "word": "deploy more than 300 humanoid robots",
+   "checked": "Customer said, trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-03-18",
+   "last": "2026-03-18",
+   "note": "Renault invested in Wandercraft in 2025. Reports say Calvin has worked at Douai since Feb 2026. Renault and Wandercraft have not confirmed that yet.",
+   "sources": [
+    {
+     "id": "calvin-40-renault-group",
+     "date": "2026-03-18",
+     "publisher": "Assembly Magazine",
+     "words_quoted": "deploy more than 300 humanoid robots",
+     "url": "https://www.assemblymag.com/articles/99929-renault-to-deploy-hundreds-of-humanoids"
+    }
+   ]
+  },
+  {
+   "id": "digit-toyota-motor-manufacturing-canada",
+   "customer": "Toyota Motor Manufacturing Canada",
+   "site": "Woodstock, Ontario",
+   "country": "Canada",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": 7,
+   "units_note": "seven robots, starting with three",
+   "use": "Car making",
+   "task": "unloading totes of parts from an automated tugger",
+   "status": "production",
+   "word": "commercial agreement (robots-as-a-service)",
+   "checked": "Maker said, trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-02-19",
+   "last": "2026-02-19",
+   "note": "Follows about a year-long pilot. Contract signed. Rollout starts with three units.",
+   "sources": [
+    {
+     "id": "digit-toyota-motor-manufacturing-canada",
+     "date": "2026-02-19",
+     "publisher": "TechCrunch",
+     "words_quoted": "contracted seven robots",
+     "url": "https://techcrunch.com/2026/02/19/toyota-hires-seven-agility-humanoid-robots-for-canadian-factory/"
+    }
+   ]
+  },
+  {
+   "id": "digit-mercado-libre",
+   "customer": "Mercado Libre",
+   "site": "San Antonio, Texas",
+   "country": "USA",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "not found",
+   "use": "Warehouse",
+   "task": "fulfilment tasks (initial)",
+   "status": "planned",
+   "word": "commercial agreement to deploy",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-12-10",
+   "last": "2026-11-02",
+   "note": "Announced 10 Dec 2025, so just inside the window. Plan to extend to Latin America later. Agility's Nov 2026 update still lists it as a customer, no detail.",
+   "sources": [
+    {
+     "id": "digit-mercado-libre",
+     "date": "2026-11-02",
+     "publisher": "Robotics & Automation News",
+     "words_quoted": "Mercado Libre listed as customer",
+     "url": "https://roboticsandautomationnews.com/2026/11/02/agility-robotics-says-more-than-30-companies-considering-digit-humanoid-robot/106595/"
+    }
+   ]
+  },
+  {
+   "id": "digit-agco",
+   "customer": "AGCO",
+   "site": "Hesston, Kansas",
+   "country": "USA",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "not specified",
+   "use": "Farm machinery making",
+   "task": "not specified",
+   "status": "planned",
+   "word": "recently agreed to run a Digit pilot",
+   "checked": "reporter",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-10-20",
+   "last": "2026-11-02",
+   "note": "Pilot due to begin in 2027. Agility listed AGCO among companies trying Digit (Nov 2026).",
+   "sources": [
+    {
+     "id": "digit-agco",
+     "date": "2026-11-02",
+     "publisher": "Robotics & Automation News",
+     "words_quoted": "agreed to run a Digit pilot",
+     "url": "https://roboticsandautomationnews.com/2026/11/02/agility-robotics-says-more-than-30-companies-considering-digit-humanoid-robot/106595/"
+    }
+   ]
+  },
+  {
+   "id": "aeon-bmw",
+   "customer": "BMW",
+   "site": "Plant Leipzig",
+   "country": "Germany",
+   "robot": "AEON",
+   "maker": "Hexagon Robotics",
+   "form": "wheels",
+   "units": null,
+   "units_note": "not stated",
+   "use": "Car making",
+   "task": "high-voltage battery assembly and component manufacturing",
+   "status": "pilot",
+   "word": "pilot phase planned for summer 2026",
+   "checked": "customer",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-02-27",
+   "last": "2026-02-27",
+   "note": "BMW newsroom: first test Dec 2025, further test from April 2026, pilot phase planned summer 2026. AEON is a wheel-footed humanoid with arms (form per trade description, not BMW). Current status after summer not confirmed.",
+   "sources": [
+    {
+     "id": "aeon-bmw",
+     "date": "2026-02-27",
+     "publisher": "BMW Group newsroom",
+     "words_quoted": "pilot phase planned for summer 2026",
+     "url": "https://newsroom.bmwgroup.com/global/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time"
+    }
+   ]
+  },
+  {
+   "id": "figure-03-bmw",
+   "customer": "BMW",
+   "site": "Plant Spartanburg, South Carolina",
+   "country": "USA",
+   "robot": "Figure 03",
+   "maker": "Figure AI",
+   "form": "legs",
+   "units": null,
+   "units_note": "not disclosed",
+   "use": "Car making",
+   "task": "picking unsorted parts from large containers and sorting onto sequencing trolleys",
+   "status": "pilot",
+   "word": "arrived in Hall 52",
+   "checked": "Maker and customer said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-06-29",
+   "last": "2026-06-30",
+   "note": "Successor to Figure 02 at the same plant, now in logistics: sorting unsorted parts onto sequencing trolleys. BMW says it is still evaluating more uses.",
+   "sources": [
+    {
+     "id": "figure-03-bmw",
+     "date": "2026-06-30",
+     "publisher": "Figure AI",
+     "words_quoted": "arrived in Hall 52",
+     "url": "https://www.figure.ai/news/f-03-at-bmw"
+    },
+    {
+     "id": "figure-03-bmw",
+     "date": "2026-06-29",
+     "publisher": "The Robot Report",
+     "words_quoted": "will deploy",
+     "url": "https://www.therobotreport.com/bmw-group-deploys-figure-03-humanoid-after-tests-previous-version/"
+    }
+   ]
+  },
+  {
+   "id": "hmnd-01-alpha-siemens",
+   "customer": "Siemens",
+   "site": "Erlangen electronics plant",
+   "country": "Germany",
+   "robot": "HMND 01 Alpha",
+   "maker": "Humanoid",
+   "form": "wheels",
+   "units": null,
+   "units_note": "not stated, two-week on-site deployment",
+   "use": "Electronics making",
+   "task": "de-stacking totes and placing them on a conveyor",
+   "status": "pilot",
+   "word": "proof of concept completed",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-01-16",
+   "last": "2026-01-16",
+   "note": "Met all target metrics (60 tote moves per hour, over 90% success). Wider rollout possible, not decided. Erlangen site from a TNW report in search results.",
+   "sources": [
+    {
+     "id": "hmnd-01-alpha-siemens",
+     "date": "2026-01-16",
+     "publisher": "The Robot Report",
+     "words_quoted": "proof of concept met all target metrics",
+     "url": "https://www.therobotreport.com/humanoid-siemens-proof-of-concept-may-lead-more-industrial-deployments/"
+    }
+   ]
+  },
+  {
+   "id": "hmnd-01-bosch",
+   "customer": "Bosch",
+   "site": "Buehl intralogistics facility",
+   "country": "Germany",
+   "robot": "HMND 01",
+   "maker": "Humanoid",
+   "form": null,
+   "units": null,
+   "units_note": "not given",
+   "use": "Warehouse",
+   "task": "moving boxes from conveyor to trolley (five box sizes)",
+   "status": "pilot",
+   "word": "proof of concept completed March 2026",
+   "checked": "reporter",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-05-21",
+   "last": "2026-05-21",
+   "note": "Proof of concept completed in March 2026. Bosch is also Humanoid's contract manufacturer in Europe.",
+   "sources": [
+    {
+     "id": "hmnd-01-bosch",
+     "date": "2026-05-21",
+     "publisher": "The Robot Report",
+     "words_quoted": "POC at Bosch intralogistics facility in Buehl",
+     "url": "https://www.therobotreport.com/humanoid-partners-with-bosch-schaeffler-scale-robot-production/"
+    }
+   ]
+  },
+  {
+   "id": "figure-03-catalyst-brands-jcpenney",
+   "customer": "Catalyst Brands (JCPenney)",
+   "site": "distribution center, Reno, Nevada",
+   "country": "USA",
+   "robot": "Figure 03",
+   "maker": "Figure AI",
+   "form": "legs",
+   "units": null,
+   "units_note": "not stated",
+   "use": "Warehouse",
+   "task": "sorting and packing, repetitive supply chain work",
+   "status": "planned",
+   "word": "agreement",
+   "checked": "Maker said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-05-26",
+   "last": "2026-05-26",
+   "note": "Figure's first deal with a Brookfield portfolio company. Outlets differ on whether robots are working yet.",
+   "sources": [
+    {
+     "id": "figure-03-catalyst-brands-jcpenney",
+     "date": "2026-05-26",
+     "publisher": "Figure AI",
+     "words_quoted": "Figure Signs Agreement with Catalyst Brands",
+     "url": "https://figure.ai/news/figure-signs-agreement-with-catalyst-brands"
+    }
+   ]
+  },
+  {
+   "id": "g1-japan-airlines",
+   "customer": "Japan Airlines",
+   "site": "Haneda Airport, Tokyo",
+   "country": "Japan",
+   "robot": "G1",
+   "maker": "Unitree",
+   "form": "legs",
+   "units": null,
+   "units_note": "not stated",
+   "use": "Airport ground work",
+   "task": "baggage and cargo loading, later cabin cleaning, towing support",
+   "status": "planned",
+   "word": "plans to begin testing in May 2026",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-04-28",
+   "last": "2026-04-28",
+   "note": "A two-year trial with JAL Ground Service and GMO AI & Robotics, to 2028. One report names the G1. Not yet confirmed that testing began.",
+   "sources": [
+    {
+     "id": "g1-japan-airlines",
+     "date": "2026-04-28",
+     "publisher": "eWeek",
+     "words_quoted": "plans to begin testing humanoid robots in May 2026",
+     "url": "https://www.eweek.com/news/japan-airlines-humanoid-robots-haneda-airport-apac/"
+    }
+   ]
+  },
+  {
+   "id": "neo-eqt-portfolio-companies",
+   "customer": "EQT (portfolio companies)",
+   "site": "US first, then Europe and Asia",
+   "country": "USA",
+   "robot": "NEO",
+   "maker": "1X Technologies",
+   "form": "legs",
+   "units": 10000,
+   "units_note": "up to, 2026 to 2030, each company decides",
+   "use": "Many",
+   "task": "not specified",
+   "status": "planned",
+   "word": "intend to roll out up to 10,000",
+   "checked": "Maker and customer said",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-12-11",
+   "last": "2025-12-11",
+   "note": "Announced 11 Dec 2025. No reporting found on units shipped. Customer is an investor, not a single site.",
+   "sources": [
+    {
+     "id": "neo-eqt-portfolio-companies",
+     "date": "2025-12-11",
+     "publisher": "The Robot Report",
+     "words_quoted": "intend to roll out up to 10,000",
+     "url": "https://www.therobotreport.com/1x-partners-with-eqt-to-roll-out-humanoids-across-its-portfolio-companies/"
+    }
+   ]
+  },
+  {
+   "id": "welding-humanoid-not-named-hd-hyundai",
+   "customer": "HD Hyundai",
+   "site": "Shipyards (HD KSOE)",
+   "country": "South Korea",
+   "robot": "Welding humanoid (not named)",
+   "maker": "Persona AI",
+   "form": "legs",
+   "units": null,
+   "units_note": "prototypes",
+   "use": "Shipbuilding",
+   "task": "welding",
+   "status": "planned",
+   "word": "partnership agreement to develop",
+   "checked": "Customer said, press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-03-23",
+   "last": "2026-03-23",
+   "note": "Prototype due by end 2026, field tests in 2027. First agreement (MOU) in May 2025.",
+   "sources": [
+    {
+     "id": "welding-humanoid-not-named-hd-hyundai",
+     "date": "2025-05-07",
+     "publisher": "PR Newswire (joint release)",
+     "words_quoted": "agreement to deploy",
+     "url": "https://www.prnewswire.com/ae/news-releases/hd-hyundai-and-persona-ai-sign-agreement-to-deploy-humanoid-welding-robots-for-shipbuilding-automation-302449282.html"
+    },
+    {
+     "id": "welding-humanoid-not-named-hd-hyundai",
+     "date": "2026-03-23",
+     "publisher": "The Korea Times",
+     "words_quoted": "partnership agreement to develop",
+     "url": "https://www.koreatimes.co.kr/business/companies/20260323/hd-hyundai-affiliates-partner-to-develop-ai-powered-welding-robots-for-shipyards"
+    }
+   ]
+  },
+  {
+   "id": "moz1-catl",
+   "customer": "CATL",
+   "site": "Zhongzhou base, Luoyang",
+   "country": "China",
+   "robot": "Moz1",
+   "maker": "Spirit AI",
+   "form": null,
+   "units": null,
+   "units_note": "Number not stated",
+   "use": "Battery making",
+   "task": "Connecting high-voltage test plugs to battery packs in final functional testing",
+   "status": "production",
+   "word": "deploy embodied intelligent robots",
+   "checked": "Customer said, business press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-12-18",
+   "last": "2025-12-18",
+   "note": "CATL called it a world first. The maker, Spirit AI, is backed by CATL's founder.",
+   "sources": [
+    {
+     "id": "moz1-catl",
+     "date": "2025-12-18",
+     "publisher": "Yicai Global",
+     "words_quoted": "world's first to deploy embodied intelligent robots to its battery pack production lines",
+     "url": "https://www.yicaiglobal.com/news/chinas-catl-deploys-embodied-intelligent-robots-at-luoyang-battery-plant"
+    }
+   ]
+  },
+  {
+   "id": "galbot-s1-catl",
+   "customer": "CATL",
+   "site": "",
+   "country": "China",
+   "robot": "Galbot S1",
+   "maker": "Galbot",
+   "form": "wheels",
+   "units": null,
+   "units_note": "not said, Galbot says hundreds of S1 in use across customers",
+   "use": "Battery making",
+   "task": "Material handling and picking, 50 kg dual-arm payload, about 8 hours per battery",
+   "status": "production",
+   "word": "formally entered CATL's smart production line",
+   "checked": "Customer said, trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-06-24",
+   "last": "2026-06-24",
+   "note": "CATL and Galbot signed a global agreement in June 2026. Reports name different plants.",
+   "sources": [
+    {
+     "id": "galbot-s1-catl",
+     "date": "2026-06-24",
+     "publisher": "CnEVPost",
+     "words_quoted": "formally entered CATL's smart production line",
+     "url": "https://cnevpost.com/2026/06/24/catl-galbot-scale-humanoid-robots-battery-factories/"
+    }
+   ]
+  },
+  {
+   "id": "walker-s2-hitachi",
+   "customer": "Hitachi",
+   "site": "Hitachi China factories, Hitachi Elevator",
+   "country": "China",
+   "robot": "Walker S2",
+   "maker": "UBTech",
+   "form": "legs",
+   "units": null,
+   "units_note": "Not stated",
+   "use": "Factory work",
+   "task": "On-site testing and scenario validation, further development on the Hitachi Elevator floor",
+   "status": "pilot",
+   "word": "introduced ... Walker S2, into select manufacturing environments",
+   "checked": "maker",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-07-13",
+   "last": "2026-07-13",
+   "note": "UBTech release on a strategic partnership with Hitachi. A CnTechPost item dated 11 May 2026 was seen in results but not opened, so the date may be earlier. The release does not say in which country the Hitachi sites are. Hitachi China is named.",
+   "sources": [
+    {
+     "id": "walker-s2-hitachi",
+     "date": "2026-07-13",
+     "publisher": "UBTech",
+     "words_quoted": "Hitachi has already introduced UBTECH's industrial-grade humanoid robot, Walker S2, into select manufacturing environments",
+     "url": "https://www.ubtrobot.com/en/about/news/826577556529221"
+    }
+   ]
+  },
+  {
+   "id": "galbot-g1-familymart",
+   "customer": "FamilyMart",
+   "site": "Dinghao DH3 store, Beijing",
+   "country": "China",
+   "robot": "Galbot G1",
+   "maker": "Galbot",
+   "form": "wheels",
+   "units": 1,
+   "units_note": "",
+   "use": "Retail",
+   "task": "Picking, placing and delivering cooked food and cold drinks, making coffee",
+   "status": "production",
+   "word": "integrated into the store's actual sales process",
+   "checked": "Maker partner quoted by business press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-04-01",
+   "last": "2026-05-14",
+   "note": "Joined staff in April 2026, per Yicai, quoting a Galbot partner. Date is the month only.",
+   "sources": [
+    {
+     "id": "galbot-g1-familymart",
+     "date": "2026-05-14",
+     "publisher": "Yicai Global",
+     "words_quoted": "integrated into the store's actual sales process",
+     "url": "https://www.yicaiglobal.com/news/embodied-ai-firms-push-robots-into-manufacturing-and-convenience-stores"
+    }
+   ]
+  },
+  {
+   "id": "iron-baosteel-baowu",
+   "customer": "Baosteel (Baowu)",
+   "site": "Baosteel facilities (not named)",
+   "country": "China",
+   "robot": "IRON",
+   "maker": "Xpeng",
+   "form": "legs",
+   "units": null,
+   "units_note": "Not stated",
+   "use": "Steel making",
+   "task": "Inspection trials and other complex operations",
+   "status": "planned",
+   "word": "will soon be deployed",
+   "checked": "maker",
+   "autonomy": null,
+   "hours": null,
+   "first": "2025-11-05",
+   "last": "2025-11-06",
+   "note": "Announced at Xpeng's AI Day in Nov 2025. In Sep 2026 trials were still described as expected.",
+   "sources": [
+    {
+     "id": "iron-baosteel-baowu",
+     "date": "2025-11-06",
+     "publisher": "SMM (metal.com)",
+     "words_quoted": "will soon be deployed",
+     "url": "https://news.metal.com/en/newscontent/103608547"
+    }
+   ]
+  },
+  {
+   "id": "apollo-gxo-logistics",
+   "customer": "GXO Logistics",
+   "site": "",
+   "country": "USA",
+   "robot": "Apollo",
+   "maker": "Apptronik",
+   "form": "legs",
+   "units": null,
+   "units_note": "up to 1,000 over four years (non-binding letter of intent)",
+   "use": "Warehouse",
+   "task": "Picking, case and tote moving, packing and sorting (trials from 2027)",
+   "status": "planned",
+   "word": "letter of intent",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-11-12",
+   "last": "2026-11-12",
+   "note": "A non-binding letter of intent for up to 1,000 Apollo robots over four years, as a service. It depends on trials and on agreed performance, safety and operating targets. Trials begin in 2027 and a first North American rollout would start in late 2027.",
+   "sources": [
+    {
+     "id": "apollo-gxo-logistics",
+     "date": "2026-11-12",
+     "publisher": "DC Velocity",
+     "words_quoted": "letter of intent",
+     "url": "https://www.dcvelocity.com/material-handling/robotics/gxo-could-deploy-1000-apptronik-humanoid-robots-over-four-years"
+    }
+   ]
+  },
+  {
+   "id": "digit-us-air-force-via-asylon-robotics",
+   "customer": "US Air Force (via Asylon Robotics)",
+   "site": "Warner Robins Air Logistics Complex, Robins Air Force Base, Georgia",
+   "country": "USA",
+   "robot": "Digit",
+   "maker": "Agility Robotics",
+   "form": "legs",
+   "units": null,
+   "units_note": "",
+   "use": "Aircraft maintenance",
+   "task": "Hands-on work in aircraft inspections, alongside Asylon's drones and robot dogs",
+   "status": "planned",
+   "word": "to test",
+   "checked": "Trade press",
+   "autonomy": null,
+   "hours": null,
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "note": "Asylon Robotics won a multi-million-dollar Small Business Innovation Research (SBIR) Direct-to-Phase II contract from the Air Force and brings Digit into it. The source gives no number of robots.",
+   "sources": [
+    {
+     "id": "digit-us-air-force-via-asylon-robotics",
+     "date": "2026-12-03",
+     "publisher": "The Robot Report",
+     "words_quoted": "to test",
+     "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+    }
+   ]
+  }
+ ]
+}
